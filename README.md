@@ -5,14 +5,28 @@
 
 The Claude Code plugin marketplace for [Estimay](https://estimay.io), free planning poker. The `estimay` plugin connects Claude Code to Estimay's MCP server and adds a skill for running planning poker the right way round: the assistant prepares the room and records the outcome; the team votes.
 
-## What is Estimay.io?
+## What is Estimay?
 
-Estimay is a collaborative planning poker app for agile teams.
+Estimay is a planning poker (scrum poker) app for agile teams. People join a room from a link, with no sign-up, and vote with hidden cards, live or in their own time. Every feature is free today.
+
+With the plugin, Claude Code can:
+
+- set up a room and import a whole sprint, list or milestone from Jira, Linear, Trello, Asana or GitHub;
+- run the rounds, and follow a meeting as it goes on;
+- sit in with a seat of its own, marked AI, whose card, reason and confidence stay face down until the reveal;
+- find finished stories like one, with what they were estimated at;
+- say where the team's votes were far apart, and write the agreed estimates back to the tracker.
+
+Nobody, the assistant included, sees the team's cards before the reveal.
+
+This repository holds the plugin, which is open source (MIT). The Estimay app and its MCP server are a hosted service and are not open source.
 
 - Main site: https://estimay.io
-- Product overview and developer docs: https://estimay.io/developers
+- Every tool, prompt and the sign-in: https://estimay.io/developers
 - MCP server endpoint: https://estimay.io/api/mcp
 - Assistant connections (manage or disconnect): https://estimay.io/connect/assistant
+
+## Install
 
 ```
 /plugin marketplace add grynyk/estimay-claude
